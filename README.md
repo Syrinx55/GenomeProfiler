@@ -1,6 +1,6 @@
 # GenomeProfiler [![install with bioconda](https://img.shields.io/badge/install%20with-bioconda-brightgreen.svg?style=flat)](http://bioconda.github.io/recipes/genome_profiler/README.html) [![Anaconda-Server Badge](https://anaconda.org/bioconda/genome_profiler/badges/license.svg)](https://anaconda.org/bioconda/genome_profiler) [![Anaconda-Server Badge](https://anaconda.org/bioconda/genome_profiler/badges/platforms.svg)](https://anaconda.org/bioconda/genome_profiler) [![Python & Bioconda CI](https://github.com/Syrinx55/GenomeProfiler/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Syrinx55/GenomeProfiler/actions/workflows/ci.yml)
 
-Welcome to GenomeProfiler! GenomeProfiler is an automated pipeline for the profiling of prokaryotes and plasmids, including gene annotation across a wide range of features. GenomeProfiler provides features and nucleotide coordinates of metadata features for easy use in visual profiling and other analyses. Current features include antibiotic resistance genes, virulence genes, mobile genetic elements, finding related plasmids (for plasmid input), and more.
+Welcome to GenomeProfiler! GenomeProfiler is an automated pipeline for the profiling of prokaryotes, including gene annotation across a wide range of features. GenomeProfiler provides features and nucleotide coordinates of metadata features for easy use in visual profiling and other analyses. Current features include antibiotic resistance genes, virulence genes, mobile genetic elements, finding related plasmids (for plasmid input), and more.
 
 ## Install
 
