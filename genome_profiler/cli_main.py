@@ -150,7 +150,7 @@ def main():
         parser.add_argument(
             "--include-tools",
             nargs="*",
-            help="Tools to include: abricate, isescan, mobileog, ectyper, tncentral, integron, islandviewer, plsdb, phastest, parser",
+            help="Tools to include: abricate, isescan, mobileog, ectyper, tncentral, integron, islandviewer, plsdb, parser",
         )
         parser.add_argument("--fasta")
         parser.add_argument("--genbank")
